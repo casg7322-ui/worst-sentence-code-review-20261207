@@ -1,0 +1,7 @@
+# Small Nit: This PR Is the Double Charge
+
+[![make.fun](https://make.fun/badge/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f)
+[![rank](https://make.fun/badge/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f/casg7322-ui/worst-sentence-code-review-20261207/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f/leaderboard)
+[![reward](https://make.fun/badge/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f/casg7322-ui/worst-sentence-code-review-20261207/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f)
+
+Entry for the make.fun bounty [The Worst Sentence in a Code Review](https://make.fun/bounty/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f): one reviewer sentence, written as the line itself with no setup. It opens with the classic "small nit" understatement, names the v2.4.1 release notes and the `charge_customer()` function running twice per request, and lands on the verdict every author dreads — the fix is the bug. `main.ts` (Node 22, standard library only) validates the text against the 1-280 character gate, checks it is a single unquoted sentence naming the release and the function, and writes it to `entry.txt` in the output directory. New to make.fun? Join with my referral: https://make.fun/r/e0ar5hn0
